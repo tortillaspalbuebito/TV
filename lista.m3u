@@ -4189,8 +4189,6 @@ https://jmp2.uk/plu-62154548a2be360007cb02f0.m3u8
 https://jmp2.uk/plu-64025592953da40008bf9238.m3u8
 #EXTINF:-1 tvg-id="Pluto656e2536fbc15b00084ae29d.mx" tvg-logo="https://images.pluto.tv/channels/656e2536fbc15b00084ae29d/colorLogoPNG.png" group-title="Undefined",Mi Coche Clásico
 https://jmp2.uk/plu-656e2536fbc15b00084ae29d.m3u8
-#EXTINF:-1 tvg-id="Pluto60e5ea9a9bb4200008376f76.mx" tvg-logo="https://images.pluto.tv/channels/60e5ea9a9bb4200008376f76/colorLogoPNG.png" group-title="Undefined",Motorvision TV
-https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8
 #EXTINF:-1 tvg-id="Pluto6419ab7c9189ce000865a469.mx" tvg-logo="https://images.pluto.tv/channels/6419ab7c9189ce000865a469/colorLogoPNG.png" group-title="Undefined",COPS
 https://jmp2.uk/plu-6419ab7c9189ce000865a469.m3u8
 #EXTINF:-1 tvg-id="Pluto5f23102d5e239d00074b092a.mx" tvg-logo="https://images.pluto.tv/channels/5f23102d5e239d00074b092a/colorLogoPNG.png" group-title="Undefined",Empeños a lo bestia
@@ -4295,6 +4293,8 @@ https://jmp2.uk/plu-66b26665d512590008c507b7.m3u8
 https://jmp2.uk/plu-5ff608e60e2996000768c366.m3u8
 #EXTINF:-1 tvg-id="Pluto6495c6ad115d060008bf6b52.mx" tvg-logo="https://images.pluto.tv/channels/6495c6ad115d060008bf6b52/colorLogoPNG_1790867210933.png" group-title="Undefined",PAW Patrol Patrulla de Cachorros
 https://jmp2.uk/plu-6495c6ad115d060008bf6b52.m3u8
+#EXTINF:-1 tvg-id="Pluto656e28a2954b020008ed133a.mx" tvg-logo="https://images.pluto.tv/channels/656e28a2954b020008ed133a/colorLogoPNG.png" group-title="Undefined",Dora, La Exploradora
+https://jmp2.uk/plu-656e28a2954b020008ed133a.m3u8
 #EXTINF:-1 tvg-id="Pluto619d5e6a093e7c0007489211.mx" tvg-logo="https://images.pluto.tv/channels/619d5e6a093e7c0007489211/colorLogoPNG.png" group-title="Undefined",Baby Shark TV
 https://jmp2.uk/plu-619d5e6a093e7c0007489211.m3u8
 #EXTINF:-1 tvg-id="Pluto5f4d3d06fb60d8000781fce8.mx" tvg-logo="https://images.pluto.tv/channels/5f4d3d06fb60d8000781fce8/colorLogoPNG.png" group-title="Undefined",El Reino Infantil
@@ -4615,7 +4615,7 @@ https://jmp2.uk/stvp-USBD2700005KL
 https://jmp2.uk/stvp-USBD2700004ME
 #EXTINF:-1 tvg-id="SamsungUSBA3800001E0.us" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3800001E0_20250325T020215SQUARE.png" group-title="Latino",Cine Romantico
 https://jmp2.uk/stvp-USBA3800001E0
-#EXTINF:-1 tvg-id="SamsungUS1700019P7.us" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1700019P7_20260804T045518SQUARE.png" group-title="Latino",CJ ENM K-Novela en Espanol
+#EXTINF:-1 tvg-id="SamsungUS1700019P7.us" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US1700019P7_20261201T052855SQUARE.png" group-title="Latino",CJ ENM K-Novela en Espanol
 https://jmp2.uk/stvp-US1700019P7
 #EXTINF:-1 tvg-id="SamsungUSAJ1700009QJ.us" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ1700009QJ_20260421T141816SQUARE.png" group-title="Latino",FreeTV Estelar
 https://jmp2.uk/stvp-USAJ1700009QJ
@@ -4653,7 +4653,7 @@ https://jmp2.uk/stvp-ES26000068D
 https://jmp2.uk/stvp-ES4700001VS
 #EXTINF:-1 tvg-id="SamsungES4400002LI.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4400002LI_20260707T050954SQUARE.png" group-title="Entretenimiento",Mi Casa (España)
 https://jmp2.uk/stvp-ES4400002LI
-#EXTINF:-1 tvg-id="SamsungES1700003C6.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700003C6_20260915T035734SQUARE.png" group-title="Entretenimiento",CJ ENM K-Novela en Español (España)
+#EXTINF:-1 tvg-id="SamsungES1700003C6.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700003C6_20261201T052754SQUARE.png" group-title="Entretenimiento",CJ ENM K-Novela en Español (España)
 https://jmp2.uk/stvp-ES1700003C6
 #EXTINF:-1 tvg-id="SamsungES400002P5.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES400002P5_20261124T072646SQUARE.png" group-title="Serie",Cuéntame cómo pasó (España)
 https://jmp2.uk/stvp-ES400002P5
@@ -4671,7 +4671,7 @@ https://jmp2.uk/stvp-ES2900001DQ
 https://jmp2.uk/stvp-ES2900002JG
 #EXTINF:-1 tvg-id="SamsungES200040YF.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200040YF_20260127T040143SQUARE.png" group-title="Serie",Series K DRAMA (España)
 https://jmp2.uk/stvp-ES200040YF
-#EXTINF:-1 tvg-id="SamsungES200041FT.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200041FT_20260127T040140SQUARE.png" group-title="Serie",Series K COMEDIA ROMÁNTICA (España)
+#EXTINF:-1 tvg-id="SamsungES200041FT.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200041FT_20261201T052759SQUARE.png" group-title="Serie",Series K COMEDIA ROMÁNTICA (España)
 https://jmp2.uk/stvp-ES200041FT
 #EXTINF:-1 tvg-id="SamsungES260000968.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES260000968_20260707T050947SQUARE.png" group-title="Noticias",Euronews EN DIRECTO (España)
 https://jmp2.uk/stvp-ES260000968
@@ -4701,7 +4701,7 @@ https://jmp2.uk/stvp-ES3300001MC
 https://jmp2.uk/stvp-ES2600005G9
 #EXTINF:-1 tvg-id="SamsungES45000012U.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES45000012U_20251202T002544SQUARE.png" group-title="Crimen",Alerta Cobra (España)
 https://jmp2.uk/stvp-ES45000012U
-#EXTINF:-1 tvg-id="SamsungESBD2600001ME.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD2600001ME_20250923T011606SQUARE.png" group-title="Deporte",Tennis Channel (España)
+#EXTINF:-1 tvg-id="SamsungESBD2600001ME.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD2600001ME_20261201T052810SQUARE.png" group-title="Deporte",Tennis Channel (España)
 https://jmp2.uk/stvp-ESBD2600001ME
 #EXTINF:-1 tvg-id="SamsungES30000091V.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES30000091V_20241022T050555SQUARE.png" group-title="Deporte",MyPadel TV (España)
 https://jmp2.uk/stvp-ES30000091V
@@ -4713,6 +4713,8 @@ https://jmp2.uk/stvp-ES4300004JP
 https://jmp2.uk/stvp-ES3200003OC
 #EXTINF:-1 tvg-id="SamsungES31000013F.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES31000013F_20260324T034829SQUARE.png" group-title="Deporte",INTER 24/7 (España)
 https://jmp2.uk/stvp-ES31000013F
+#EXTINF:-1 tvg-id="SamsungESBD3200001EG.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD3200001EG_20241022T051031SQUARE.png" group-title="Deporte",Motorvision (España)
+https://jmp2.uk/stvp-ESBD3200001EG
 #EXTINF:-1 tvg-id="SamsungES51000017V.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES51000017V_20260120T031334SQUARE.png" group-title="Deporte",Rally.TV FAST+ (España)
 https://jmp2.uk/stvp-ES51000017V
 #EXTINF:-1 tvg-id="SamsungES3400002PY.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3400002PY_20250121T012834SQUARE.png" group-title="Deporte",Surf Channel (España)
@@ -4841,7 +4843,7 @@ https://jmp2.uk/stvp-ES190000224
 https://jmp2.uk/stvp-ES1900003JT
 #EXTINF:-1 tvg-id="SamsungES1800006ZS.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800006ZS_20260528T055835SQUARE.png" group-title="Música & ambiente",Rainy Day Vibes (España)
 https://jmp2.uk/stvp-ES1800006ZS
-#EXTINF:-1 tvg-id="SamsungES1800009VX.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800009VX_20261006T033907SQUARE.png" group-title="Música & ambiente",Fall Vibes (España)
+#EXTINF:-1 tvg-id="SamsungES1800009VX.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800009VX_20261201T052731SQUARE.png" group-title="Música & ambiente",Fall Vibes (España)
 https://jmp2.uk/stvp-ES1800009VX
 #EXTINF:-1 tvg-id="SamsungES1800007GH.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800007GH_20260528T055756SQUARE.png" group-title="Música & ambiente",Island Vibes (España)
 https://jmp2.uk/stvp-ES1800007GH

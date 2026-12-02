@@ -4656,7 +4656,7 @@ https://jmp2.uk/stvp-ES26000068D
 https://jmp2.uk/stvp-ES4700001VS
 #EXTINF:-1 tvg-id="SamsungES4400002LI.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4400002LI_20260707T050954SQUARE.png" group-title="Entretenimiento",Mi Casa (España)
 https://jmp2.uk/stvp-ES4400002LI
-#EXTINF:-1 tvg-id="SamsungES1700003C6.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700003C6_20261201T052754SQUARE.png" group-title="Entretenimiento",CJ ENM K-Novela en Español (España)
+#EXTINF:-1 tvg-id="SamsungES1700003C6.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700003C6_20261201T052754SQUARE.png" group-title="Entretenimiento",CJ ENM K-Novelas en Español (España)
 https://jmp2.uk/stvp-ES1700003C6
 #EXTINF:-1 tvg-id="SamsungES400002P5.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES400002P5_20261124T072646SQUARE.png" group-title="Serie",Cuéntame cómo pasó (España)
 https://jmp2.uk/stvp-ES400002P5
@@ -4686,7 +4686,7 @@ https://jmp2.uk/stvp-ESBC1400001L8
 https://jmp2.uk/stvp-ESBD190000137
 #EXTINF:-1 tvg-id="SamsungESBD36000026Z.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD36000026Z_20260317T034118SQUARE.png" group-title="Noticias",CNBC (España)
 https://jmp2.uk/stvp-ESBD36000026Z
-#EXTINF:-1 tvg-id="SamsungES2300004XW.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2300004XW_20251118T015346SQUARE.png" group-title="Noticias",Al Jazeera (España)
+#EXTINF:-1 tvg-id="SamsungES2300004XW.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2300004XW_20261202T005450SQUARE.png" group-title="Noticias",Al Jazeera (España)
 https://jmp2.uk/stvp-ES2300004XW
 #EXTINF:-1 tvg-id="SamsungES3400004SS.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3400004SS_20250624T020505SQUARE.png" group-title="Noticias",Sky News International (España)
 https://jmp2.uk/stvp-ES3400004SS
@@ -4838,6 +4838,10 @@ https://jmp2.uk/stvp-ES32000027M
 https://jmp2.uk/stvp-ES1700005ME
 #EXTINF:-1 tvg-id="SamsungES3900001QG.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3900001QG_20260915T035740SQUARE.png" group-title="Música & ambiente",CJ ENM K-POP (España)
 https://jmp2.uk/stvp-ES3900001QG
+#EXTINF:-1 tvg-id="SamsungES4100006L1.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4100006L1_20261201T052824SQUARE.png" group-title="Música & ambiente",Holiday Fireplace Vibes (España)
+https://jmp2.uk/stvp-ES4100006L1
+#EXTINF:-1 tvg-id="SamsungES41000054B.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES41000054B_20261201T052816SQUARE.png" group-title="Música & ambiente",Christmas Vibes (España)
+https://jmp2.uk/stvp-ES41000054B
 #EXTINF:-1 tvg-id="SamsungESBA1500001C4.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA1500001C4_20260915T043012SQUARE.png" group-title="Música & ambiente",Deluxe Lounge HD (España)
 https://jmp2.uk/stvp-ESBA1500001C4
 #EXTINF:-1 tvg-id="SamsungES190000224.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES190000224_20260528T055738SQUARE.png" group-title="Música & ambiente",Cozy Vibes (España)
@@ -4846,7 +4850,7 @@ https://jmp2.uk/stvp-ES190000224
 https://jmp2.uk/stvp-ES1900003JT
 #EXTINF:-1 tvg-id="SamsungES1800006ZS.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800006ZS_20260528T055835SQUARE.png" group-title="Música & ambiente",Rainy Day Vibes (España)
 https://jmp2.uk/stvp-ES1800006ZS
-#EXTINF:-1 tvg-id="SamsungES1800009VX.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800009VX_20261201T052731SQUARE.png" group-title="Música & ambiente",Fall Vibes (España)
+#EXTINF:-1 tvg-id="SamsungES1800009VX.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800009VX_20261201T052731SQUARE.png" group-title="Música & ambiente",Winter Vibes (España)
 https://jmp2.uk/stvp-ES1800009VX
 #EXTINF:-1 tvg-id="SamsungES1800007GH.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800007GH_20260528T055756SQUARE.png" group-title="Música & ambiente",Island Vibes (España)
 https://jmp2.uk/stvp-ES1800007GH

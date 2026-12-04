@@ -4223,6 +4223,8 @@ https://jmp2.uk/plu-62154548a2be360007cb02f0.m3u8
 https://jmp2.uk/plu-64025592953da40008bf9238.m3u8
 #EXTINF:-1 tvg-id="Pluto656e2536fbc15b00084ae29d.mx" tvg-logo="https://images.pluto.tv/channels/656e2536fbc15b00084ae29d/colorLogoPNG.png" group-title="Undefined",Mi Coche Clásico
 https://jmp2.uk/plu-656e2536fbc15b00084ae29d.m3u8
+#EXTINF:-1 tvg-id="Pluto60e5ea9a9bb4200008376f76.mx" tvg-logo="https://images.pluto.tv/channels/60e5ea9a9bb4200008376f76/colorLogoPNG.png" group-title="Undefined",Motorvision TV
+https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8
 #EXTINF:-1 tvg-id="Pluto6419ab7c9189ce000865a469.mx" tvg-logo="https://images.pluto.tv/channels/6419ab7c9189ce000865a469/colorLogoPNG.png" group-title="Undefined",COPS
 https://jmp2.uk/plu-6419ab7c9189ce000865a469.m3u8
 #EXTINF:-1 tvg-id="Pluto5f23102d5e239d00074b092a.mx" tvg-logo="https://images.pluto.tv/channels/5f23102d5e239d00074b092a/colorLogoPNG.png" group-title="Undefined",Empeños a lo bestia
@@ -4327,8 +4329,6 @@ https://jmp2.uk/plu-66b26665d512590008c507b7.m3u8
 https://jmp2.uk/plu-5ff608e60e2996000768c366.m3u8
 #EXTINF:-1 tvg-id="Pluto6495c6ad115d060008bf6b52.mx" tvg-logo="https://images.pluto.tv/channels/6495c6ad115d060008bf6b52/colorLogoPNG_1790867210933.png" group-title="Undefined",PAW Patrol Patrulla de Cachorros
 https://jmp2.uk/plu-6495c6ad115d060008bf6b52.m3u8
-#EXTINF:-1 tvg-id="Pluto656e28a2954b020008ed133a.mx" tvg-logo="https://images.pluto.tv/channels/656e28a2954b020008ed133a/colorLogoPNG.png" group-title="Undefined",Dora, La Exploradora
-https://jmp2.uk/plu-656e28a2954b020008ed133a.m3u8
 #EXTINF:-1 tvg-id="Pluto619d5e6a093e7c0007489211.mx" tvg-logo="https://images.pluto.tv/channels/619d5e6a093e7c0007489211/colorLogoPNG.png" group-title="Undefined",Baby Shark TV
 https://jmp2.uk/plu-619d5e6a093e7c0007489211.m3u8
 #EXTINF:-1 tvg-id="Pluto5f4d3d06fb60d8000781fce8.mx" tvg-logo="https://images.pluto.tv/channels/5f4d3d06fb60d8000781fce8/colorLogoPNG.png" group-title="Undefined",El Reino Infantil
@@ -4349,6 +4349,8 @@ https://jmp2.uk/plu-5f85ca40eda1b10007b967cd.m3u8
 https://jmp2.uk/plu-699763787cfe0ffadadd106f.m3u8
 #EXTINF:-1 tvg-id="Pluto67a3b45a21af380008133aa4.ar" tvg-logo="https://images.pluto.tv/channels/67a3b45a21af380008133aa4/colorLogoPNG.png" group-title="Deportes",Realmadrid TV
 https://jmp2.uk/plu-67a3b45a21af380008133aa4.m3u8
+#EXTINF:-1 tvg-id="Pluto656e28a2954b020008ed133a.ar" tvg-logo="https://images.pluto.tv/channels/656e28a2954b020008ed133a/colorLogoPNG.png" group-title="Kids",Dora, La Exploradora
+https://jmp2.uk/plu-656e28a2954b020008ed133a.m3u8
 #EXTINF:-1 tvg-id="Pluto5d8d08395f39465da6fb3ec4.us" tvg-logo="https://images.pluto.tv/channels/5d8d08395f39465da6fb3ec4/colorLogoPNG.png" group-title="Kids",Nickelodeon en español
 https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8
 #EXTINF:-1 tvg-id="Pluto69e6be40fde57cd5ba562b29.us" tvg-logo="https://images.pluto.tv/channels/69e6be40fde57cd5ba562b29/colorLogoPNG_1777592109830.png" group-title="Kids",Pokémon en español
@@ -4749,8 +4751,6 @@ https://jmp2.uk/stvp-ES4300004JP
 https://jmp2.uk/stvp-ES3200003OC
 #EXTINF:-1 tvg-id="SamsungES31000013F.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES31000013F_20260324T034829SQUARE.png" group-title="Deporte",INTER 24/7 (España)
 https://jmp2.uk/stvp-ES31000013F
-#EXTINF:-1 tvg-id="SamsungESBD3200001EG.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD3200001EG_20241022T051031SQUARE.png" group-title="Deporte",Motorvision (España)
-https://jmp2.uk/stvp-ESBD3200001EG
 #EXTINF:-1 tvg-id="SamsungES51000017V.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES51000017V_20260120T031334SQUARE.png" group-title="Deporte",Rally.TV FAST+ (España)
 https://jmp2.uk/stvp-ES51000017V
 #EXTINF:-1 tvg-id="SamsungES3400002PY.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3400002PY_20250121T012834SQUARE.png" group-title="Deporte",Surf Channel (España)

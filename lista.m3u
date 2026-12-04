@@ -4347,6 +4347,8 @@ https://jmp2.uk/plu-6a739fb3c1842722eaf5eb1f.m3u8
 https://jmp2.uk/plu-5f85ca40eda1b10007b967cd.m3u8
 #EXTINF:-1 tvg-id="Pluto699763787cfe0ffadadd106f.ar" tvg-logo="https://images.pluto.tv/channels/699763787cfe0ffadadd106f/colorLogoPNG_1774993772357.png" group-title="Novelas",Mi Gorda Bella
 https://jmp2.uk/plu-699763787cfe0ffadadd106f.m3u8
+#EXTINF:-1 tvg-id="Pluto60e5ea9a9bb4200008376f76.ar" tvg-logo="https://images.pluto.tv/channels/60e5ea9a9bb4200008376f76/colorLogoPNG.png" group-title="Curiosidad",Motorvision TV
+https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8
 #EXTINF:-1 tvg-id="Pluto67a3b45a21af380008133aa4.ar" tvg-logo="https://images.pluto.tv/channels/67a3b45a21af380008133aa4/colorLogoPNG.png" group-title="Deportes",Realmadrid TV
 https://jmp2.uk/plu-67a3b45a21af380008133aa4.m3u8
 #EXTINF:-1 tvg-id="Pluto5d8d08395f39465da6fb3ec4.us" tvg-logo="https://images.pluto.tv/channels/5d8d08395f39465da6fb3ec4/colorLogoPNG.png" group-title="Kids",Nickelodeon en español
@@ -4751,8 +4753,6 @@ https://jmp2.uk/stvp-ES4300004JP
 https://jmp2.uk/stvp-ES3200003OC
 #EXTINF:-1 tvg-id="SamsungES31000013F.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES31000013F_20260324T034829SQUARE.png" group-title="Deporte",INTER 24/7 (España)
 https://jmp2.uk/stvp-ES31000013F
-#EXTINF:-1 tvg-id="SamsungESBD3200001EG.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD3200001EG_20241022T051031SQUARE.png" group-title="Deporte",Motorvision (España)
-https://jmp2.uk/stvp-ESBD3200001EG
 #EXTINF:-1 tvg-id="SamsungES51000017V.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES51000017V_20260120T031334SQUARE.png" group-title="Deporte",Rally.TV FAST+ (España)
 https://jmp2.uk/stvp-ES51000017V
 #EXTINF:-1 tvg-id="SamsungES3400002PY.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3400002PY_20250121T012834SQUARE.png" group-title="Deporte",Surf Channel (España)

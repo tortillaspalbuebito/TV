@@ -68,6 +68,7 @@ sub init()
     m.viendo = false
     m.revisando = false
     m.revisarManual = false
+    m.guiaInicio = -1
     m.visto = false
     m.reint = 0
     m.radios = []
@@ -82,6 +83,7 @@ sub init()
 
     m.cats.ObserveField("itemFocused", "alCambiarCategoria")
     m.lista.ObserveField("itemSelected", "alElegirCanal")
+    m.lista.ObserveField("itemFocused", "alMoverLista")
     m.panelLista.ObserveField("itemSelected", "alElegirEnPanel")
     m.guiaLista.ObserveField("itemSelected", "alElegirEnGuia")
     m.opcLista.ObserveField("itemSelected", "alElegirOpcion")
@@ -222,6 +224,9 @@ end sub
 sub alRevisarSeguro()
     m.revisando = false
     malos = m.revision.malos
+    m.revision.UnobserveField("malos")
+    m.revision.urls = []
+    m.revision = invalid
     if malos = invalid then return
     m.noAbren = {}
     for each u in malos
@@ -282,6 +287,9 @@ end sub
 sub alCargarSeguro()
     m.datos = m.tarea.resultado
     if m.datos = invalid or m.datos.c = invalid then return
+    ' la tarea guarda otra copia de todos los datos: se suelta para ahorrar memoria
+    m.tarea.UnobserveField("resultado")
+    m.tarea.resultado = {}
     m.canales = m.datos.c
     for each c in m.canales
         c.h = huella(c.u)
@@ -543,6 +551,14 @@ function textoAhora(c as object) as string
     return ""
 end function
 
+sub alMoverLista()
+    try
+        if m.lista.itemFocused mod 8 = 0 then actualizarCerca()
+    catch e
+        anotarError("alMoverLista", e)
+    end try
+end sub
+
 sub actualizarAhora()
     try
         actualizarAhoraSeguro()
@@ -552,13 +568,37 @@ sub actualizarAhora()
 end sub
 
 sub actualizarAhoraSeguro()
-    cont = m.lista.content
-    if cont <> invalid
-        for i = 0 to cont.GetChildCount() - 1
-            if i < m.vista.Count() then cont.GetChild(i).ahora = textoAhora(m.vista[i])
-        end for
+    ' Con la tele en pantalla completa no se actualiza nada (ahorra memoria y trabajo al Roku)
+    if m.viendo then return
+    if m.lista.visible then actualizarCerca()
+    if m.guiaBox.visible
+        ahora = ahoraSeg()
+        if ahora - (ahora mod 1800) <> m.guiaInicio
+            armarGuia()
+        else
+            m.guiaLinea.translation = [260 + (ahora - m.guiaInicio) / 60 * 5.5, 0]
+        end if
     end if
-    if m.guiaBox.visible then armarGuia()
+end sub
+
+' Actualiza "Ahora:" solo de los canales cerca de los que se ven en pantalla
+sub actualizarCerca()
+    cont = m.lista.content
+    if cont = invalid then return
+    foco = m.lista.itemFocused
+    if foco < 0 then foco = 0
+    desde = foco - 12
+    if desde < 0 then desde = 0
+    hasta = foco + 12
+    n = cont.GetChildCount() - 1
+    if hasta > n then hasta = n
+    for i = desde to hasta
+        if i < m.vista.Count()
+            t = textoAhora(m.vista[i])
+            it = cont.GetChild(i)
+            if it.ahora <> t then it.ahora = t
+        end if
+    end for
 end sub
 
 function horaTexto(seg as integer) as string
@@ -587,6 +627,7 @@ sub armarGuia()
     if m.datos = invalid or m.datos.p = invalid then return
     ahora = ahoraSeg()
     inicio = ahora - (ahora mod 1800)
+    m.guiaInicio = inicio
     usados = {}
     m.guiaCanales = []
     for each c in m.canales
@@ -909,6 +950,7 @@ sub volverALista()
     m.osd.visible = false
     m.panel.visible = false
     m.menu.visible = true
+    actualizarCerca()
     if m.catActual = "guia"
         m.guiaLista.SetFocus(true)
     else

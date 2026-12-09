@@ -4789,6 +4789,8 @@ https://jmp2.uk/stvp-ES20000065W
 https://jmp2.uk/stvp-ES4300004JP
 #EXTINF:-1 tvg-id="SamsungES3200003OC.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3200003OC_20251230T030907SQUARE.png" group-title="Deporte",DFB Play TV (España)
 https://jmp2.uk/stvp-ES3200003OC
+#EXTINF:-1 tvg-id="SamsungES1700007B1.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700007B1_20261208T061004SQUARE.png" group-title="Deporte",Manchester City (España)
+https://jmp2.uk/stvp-ES1700007B1
 #EXTINF:-1 tvg-id="SamsungES31000013F.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES31000013F_20260324T034829SQUARE.png" group-title="Deporte",INTER 24/7 (España)
 https://jmp2.uk/stvp-ES31000013F
 #EXTINF:-1 tvg-id="SamsungESBD3200001EG.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD3200001EG_20241022T051031SQUARE.png" group-title="Deporte",Motorvision (España)
@@ -4799,14 +4801,14 @@ https://jmp2.uk/stvp-ES51000017V
 https://jmp2.uk/stvp-ES3400002PY
 #EXTINF:-1 tvg-id="SamsungESBD2900001P9.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD2900001P9_20241022T051205SQUARE.png" group-title="Deporte",World Poker Tour (España)
 https://jmp2.uk/stvp-ESBD2900001P9
+#EXTINF:-1 tvg-id="SamsungESBC3900004ED.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC3900004ED_20261208T061019SQUARE.png" group-title="Niños",Pocoyó (España)
+https://jmp2.uk/stvp-ESBC3900004ED
 #EXTINF:-1 tvg-id="SamsungES5000001CS.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES5000001CS_20250218T035957SQUARE.png" group-title="Niños",LooLoo Kids (España)
 https://jmp2.uk/stvp-ES5000001CS
 #EXTINF:-1 tvg-id="SamsungESBD130000205.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD130000205_20241022T050609SQUARE.png" group-title="Niños",Pitufo TV (España)
 https://jmp2.uk/stvp-ESBD130000205
 #EXTINF:-1 tvg-id="SamsungES4800002OZ.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4800002OZ_20261124T074023SQUARE.png" group-title="Niños",Caillou (España)
 https://jmp2.uk/stvp-ES4800002OZ
-#EXTINF:-1 tvg-id="SamsungESBC3900004ED.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC3900004ED_20261208T061019SQUARE.png" group-title="Niños",Pocoyó (España)
-https://jmp2.uk/stvp-ESBC3900004ED
 #EXTINF:-1 tvg-id="SamsungESBC4700001GR.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC4700001GR_20241022T050629SQUARE.png" group-title="Niños",duckTV (España)
 https://jmp2.uk/stvp-ESBC4700001GR
 #EXTINF:-1 tvg-id="SamsungES4400005EJ.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4400005EJ_20251209T004308SQUARE.png" group-title="Niños",Cry Babies (España)
@@ -4905,7 +4907,7 @@ https://jmp2.uk/stvp-ES1200003SI
 https://jmp2.uk/stvp-ES2500001F9
 #EXTINF:-1 tvg-id="SamsungES4400004OX.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4400004OX_20260609T043006SQUARE.png" group-title="Música & ambiente",Metal.Rocks (España)
 https://jmp2.uk/stvp-ES4400004OX
-#EXTINF:-1 tvg-id="SamsungES700006IP.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES700006IP_20261208T060957SQUARE.png" group-title="Música & ambiente",Rolling Stones Takeover (España)
+#EXTINF:-1 tvg-id="SamsungES700006IP.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES700006IP_20261208T060957SQUARE.png" group-title="Música & ambiente",ELEVN (España)
 https://jmp2.uk/stvp-ES700006IP
 #EXTINF:-1 tvg-id="SamsungES32000027M.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES32000027M_20250729T045050SQUARE.png" group-title="Música & ambiente",CLIPS don't lie (España)
 https://jmp2.uk/stvp-ES32000027M

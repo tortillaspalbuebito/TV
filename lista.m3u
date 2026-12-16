@@ -4691,6 +4691,10 @@ https://jmp2.uk/plu-67164414e40c4a00087f450d.m3u8
 https://jmp2.uk/plu-60d3583ef310610007fb02b1.m3u8
 #EXTINF:-1 tvg-id="Pluto66c45c0de7f5e80008b82005.es" tvg-logo="https://images.pluto.tv/channels/66c45c0de7f5e80008b82005/colorLogoPNG_1775159727857.png" group-title="Noticias",CNN Headlines International (España)
 https://jmp2.uk/plu-66c45c0de7f5e80008b82005.m3u8
+#EXTINF:-1 tvg-id="Pluto5f1acc3e061597000768d4ea.es" tvg-logo="https://images.pluto.tv/channels/5f1acc3e061597000768d4ea/colorLogoPNG_1796894184409.png" group-title="Ciencia Ficción",Andrómeda (España)
+https://jmp2.uk/plu-5f1acc3e061597000768d4ea.m3u8
+#EXTINF:-1 tvg-id="Pluto5f1acc91cc9e1b000711ff21.es" tvg-logo="https://images.pluto.tv/channels/5f1acc91cc9e1b000711ff21/colorLogoPNG_1797412462998.png" group-title="Ciencia Ficción",Mutante X (España)
+https://jmp2.uk/plu-5f1acc91cc9e1b000711ff21.m3u8
 #EXTINF:-1 tvg-id="Pluto65dded9a0d456100081417ae.es" tvg-logo="https://images.pluto.tv/channels/65dded9a0d456100081417ae/colorLogoPNG.png" group-title="Series",Primeval (España)
 https://jmp2.uk/plu-65dded9a0d456100081417ae.m3u8
 #EXTINF:-1 tvg-id="Pluto65ddec1ef7f0af0008be4b65.es" tvg-logo="https://images.pluto.tv/channels/65ddec1ef7f0af0008be4b65/colorLogoPNG.png" group-title="Series",Pluto TV Series Sci-Fi (España)
@@ -4867,8 +4871,6 @@ https://jmp2.uk/stvp-ES3200003OC
 https://jmp2.uk/stvp-ES1700007B1
 #EXTINF:-1 tvg-id="SamsungES31000013F.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES31000013F_20260324T034829SQUARE.png" group-title="Deporte",INTER 24/7 (España)
 https://jmp2.uk/stvp-ES31000013F
-#EXTINF:-1 tvg-id="SamsungESBD3200001EG.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD3200001EG_20261215T040918SQUARE.png" group-title="Deporte",Motorvision (España)
-https://jmp2.uk/stvp-ESBD3200001EG
 #EXTINF:-1 tvg-id="SamsungES51000017V.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES51000017V_20260120T031334SQUARE.png" group-title="Deporte",Rally.TV FAST+ (España)
 https://jmp2.uk/stvp-ES51000017V
 #EXTINF:-1 tvg-id="SamsungES3400002PY.es" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3400002PY_20250121T012834SQUARE.png" group-title="Deporte",Surf Channel (España)

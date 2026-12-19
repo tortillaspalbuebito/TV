@@ -5173,6 +5173,8 @@ https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
 https://hls.botflix.tv/tv/index.m3u8
 #EXTINF:-1 tvg-id="BotflixRadioo.us" tvg-logo="https://i.imgur.com/JBEM8lP.png" group-title="General",Botflix Radioo
 https://hls.botflix.tv/radioo/index.m3u8
+#EXTINF:-1 tvg-id="RiahTV.us" tvg-logo="https://riahstudio.github.io/riah-tv/logo-512.png" group-title="General",Riah TV
+https://tv.riahstudio.com/live.m3u8
 #EXTINF:-1 tvg-id="CGTNSpanish.cn" tvg-logo="https://i.imgur.com/fMsJYzl.png" group-title="News",CGTN Español
 https://news.cgtn.com/resource/live/espanol/cgtn-e.m3u8
 #EXTINF:-1 tvg-id="RTenEspanol.ru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/500px-Russia-today-logo.svg.png" group-title="News",RT Español

@@ -4525,6 +4525,8 @@ https://jmp2.uk/plu-68d566603d3a9580eb461251.m3u8
 https://jmp2.uk/plu-6ad9dde3e6621e77d3ec9527.m3u8
 #EXTINF:-1 tvg-id="Pluto6ad9ddd83c78e938a8e73645.es" tvg-logo="https://images.pluto.tv/channels/6ad9ddd83c78e938a8e73645/colorLogoPNG_1795691392573.png" group-title="Nuevo en Pluto TV",Urgencias médicas de Pluto TV (España)
 https://jmp2.uk/plu-6ad9ddd83c78e938a8e73645.m3u8
+#EXTINF:-1 tvg-id="Pluto69f8b5e9c2b638404fe8f818.es" tvg-logo="https://images.pluto.tv/channels/69f8b5e9c2b638404fe8f818/colorLogoPNG_1797002677613.png" group-title="Nuevo en Pluto TV",El último tema (España)
+https://jmp2.uk/plu-69f8b5e9c2b638404fe8f818.m3u8
 #EXTINF:-1 tvg-id="Pluto650af01da1217e00091a90ce.es" tvg-logo="https://images.pluto.tv/channels/650af01da1217e00091a90ce/colorLogoPNG.png" group-title="Navidad",Doctor Who Christmas (España)
 https://jmp2.uk/plu-650af01da1217e00091a90ce.m3u8
 #EXTINF:-1 tvg-id="Pluto612ce5214bb5790007ad3016.es" tvg-logo="https://images.pluto.tv/channels/612ce5214bb5790007ad3016/colorLogoPNG.png" group-title="Crimen y Misterio",Pluto TV Paranormal (España)
@@ -4673,10 +4675,10 @@ https://jmp2.uk/plu-67164414e40c4a00087f450d.m3u8
 https://jmp2.uk/plu-60d3583ef310610007fb02b1.m3u8
 #EXTINF:-1 tvg-id="Pluto66c45c0de7f5e80008b82005.es" tvg-logo="https://images.pluto.tv/channels/66c45c0de7f5e80008b82005/colorLogoPNG_1775159727857.png" group-title="Noticias",CNN Headlines International (España)
 https://jmp2.uk/plu-66c45c0de7f5e80008b82005.m3u8
-#EXTINF:-1 tvg-id="Pluto5f1acc91cc9e1b000711ff21.es" tvg-logo="https://images.pluto.tv/channels/5f1acc91cc9e1b000711ff21/colorLogoPNG_1797412462998.png" group-title="Ciencia Ficción",Mutante X (España)
-https://jmp2.uk/plu-5f1acc91cc9e1b000711ff21.m3u8
 #EXTINF:-1 tvg-id="Pluto5f1acc3e061597000768d4ea.es" tvg-logo="https://images.pluto.tv/channels/5f1acc3e061597000768d4ea/colorLogoPNG_1796894184409.png" group-title="Ciencia Ficción",Andrómeda (España)
 https://jmp2.uk/plu-5f1acc3e061597000768d4ea.m3u8
+#EXTINF:-1 tvg-id="Pluto5f1acc91cc9e1b000711ff21.es" tvg-logo="https://images.pluto.tv/channels/5f1acc91cc9e1b000711ff21/colorLogoPNG_1797412462998.png" group-title="Ciencia Ficción",Mutante X (España)
+https://jmp2.uk/plu-5f1acc91cc9e1b000711ff21.m3u8
 #EXTINF:-1 tvg-id="Pluto65dded9a0d456100081417ae.es" tvg-logo="https://images.pluto.tv/channels/65dded9a0d456100081417ae/colorLogoPNG.png" group-title="Series",Primeval (España)
 https://jmp2.uk/plu-65dded9a0d456100081417ae.m3u8
 #EXTINF:-1 tvg-id="Pluto65ddec1ef7f0af0008be4b65.es" tvg-logo="https://images.pluto.tv/channels/65ddec1ef7f0af0008be4b65/colorLogoPNG.png" group-title="Series",Pluto TV Series Sci-Fi (España)
